@@ -42,4 +42,4 @@ B.S. Cybersecurity and Information Assurance, Western Governors University (in p
 
 I design and direct these projects and build them with AI coding tools. Every claim in them is meant to be checkable, with tests, sources and stated limits.
 
-[Personal site](https://thankcheeses.github.io/briannabaynard/) · [LinkedIn](https://www.linkedin.com/in/brianna-baynard)
+[Personal site](https://thankcheeses.github.io/briannabaynard/) · [LinkedIn](https://www.linkedin.com/in/brianna-baynard) · [X @baynardmalone](https://x.com/baynardmalone)
