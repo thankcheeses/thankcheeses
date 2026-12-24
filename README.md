@@ -1,8 +1,8 @@
 # Brianna Baynard
 
-Fraud, risk and AI governance · IAPP AIGP · ISC2 CC · Harrisburg, PA (remote)
+Independent AI Governance & Security Researcher · Creator of NHID-Clinical · IAPP AIGP · CompTIA SecAI+ · CSA TAISE · ISC² CC
 
-I investigate suspicious activity and apply written rules to real cases. I have more than five years of it in regulated programs: fraud and account-abuse reviews for a state lottery, federal grant eligibility and appeals, and identity checks before releasing patient health information. Now I turn AI governance rules into things people can test and use.
+I work at the intersection of healthcare operations, AI governance and security. I created NHID-Clinical, an open research framework and reference implementation for evaluating disclosure, delegated authority and audit evidence when AI voice agents call healthcare payers. My work focuses on healthcare voice-agent security, non-human identity, delegated authorization and receiver-side AI governance. I also bring more than five years of experience applying rules and reviewing evidence in regulated programs, including fraud and account-abuse reviews, federal grant eligibility and appeals, and identity checks before releasing patient health information.
 
 **Open to:** entry-level fraud, risk, trust and safety, AI governance, GRC, privacy and compliance roles.
 
